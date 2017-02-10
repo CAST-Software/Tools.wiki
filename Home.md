@@ -1,4 +1,4 @@
-# **Overview**
+# Overview
 
 This repository contains tools that can be used to test RTTrP implementations and integration with other systems that send and/or receive RTTrP data. Links to download packages are provided in the README of this repository. The packages should contain instructions on how to use the tools as well as an installer or the tool itself.
 
